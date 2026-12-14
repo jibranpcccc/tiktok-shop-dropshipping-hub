@@ -1,5 +1,24 @@
 [
   {
+    "id": "dropshipping-tiktok-shop-hub-discord-18",
+    "title": "E-Commerce Elite Discord Lounge",
+    "platform": "Discord",
+    "category": "DTC Mastermind",
+    "memberCount": "62,000+ members",
+    "description": "High-volume store owners sharing 7-figure scaling playbooks, media buying formulas, and private supplier networks.",
+    "joinUrl": "https://discord.gg/ecommerce",
+    "tags": [
+      "ecommerce",
+      "discord",
+      "scaling",
+      "playbook"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "dropshipping-tiktok-shop-hub-discord-17",
     "title": "Dropshipping & Ecom Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -929,24 +948,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "dropshipping-tiktok-shop-hub-discord-18",
-    "title": "E-Commerce Elite Discord Lounge",
-    "platform": "Discord",
-    "category": "DTC Mastermind",
-    "memberCount": "62,000+ members",
-    "description": "High-volume store owners sharing 7-figure scaling playbooks, media buying formulas, and private supplier networks.",
-    "joinUrl": "https://discord.gg/ecommerce",
-    "tags": [
-      "ecommerce",
-      "discord",
-      "scaling",
-      "playbook"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "dropshipping-tiktok-shop-hub-discord-19",
